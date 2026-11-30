@@ -54,3 +54,11 @@ tcb hosting deploy ./dist -e "<环境 ID>"
 ```
 
 同一托管环境已有播客等独立路径，发布时需要保留这些对象。
+
+## RSS 订阅
+
+- [全部](https://www.wengyb.com/rss/all.xml) 收录非播客文章和正式播客 RSS 中的节目，每期节目只出现一次。
+- [博客](https://www.wengyb.com/rss/blog.xml) 收录非播客文章。
+- [播客](https://www.wengyb.com/podcast/diandian/feed.xml) 沿用原节目订阅源。
+
+构建时会读取正式播客 RSS。和新一期播客一起发布时，用 `PODCAST_RSS_FILE=/绝对路径/feed.xml npm run build` 指定本次待发布的播客 RSS，并将 `dist/rss/all.xml` 纳入博客发布差异。

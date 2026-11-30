@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { rssFeeds } from '../../lib/rss-config';
+---
+<Base title="RSS 订阅">
+  <section class="shell page-section">
+    <header class="page-heading">
+      <h1>RSS 订阅</h1>
+      <p>复制订阅链接，添加到 RSS 阅读器或播客客户端。</p>
+    </header>
+    <ul class="directory-grid">
+      {Object.values(rssFeeds).map((feed) => (
+        <li><a href={feed.path}>{feed.label}<span>{feed.description}</span></a></li>
+      ))}
+    </ul>
+  </section>
+</Base>

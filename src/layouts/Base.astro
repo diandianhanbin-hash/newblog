@@ -2,6 +2,7 @@
 import Search from '../components/Search.astro';
 import { categoryUrl, getPosts, groupPosts } from '../lib/posts';
 import { contact, site } from '../lib/site';
+import { rssFeeds, rssPagePath } from '../lib/rss-config';
 import '../styles/site.css';
 
 interface Props {
@@ -26,6 +27,9 @@ const current = (path: string) => pathname === path ? 'page' : undefined;
     <meta name="theme-color" content="#fbfbfd" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonicalUrl} />
+    {Object.values(rssFeeds).map((feed) => (
+      <link rel="alternate" type="application/rss+xml" title={feed.title} href={new URL(feed.path, Astro.site)} />
+    ))}
     <title>{pageTitle}</title>
   </head>
   <body>
@@ -52,6 +56,7 @@ const current = (path: string) => pathname === path ? 'page' : undefined;
           </details>
           <a href="/tag/" aria-current={pathname.startsWith('/tags/') ? 'page' : current('/tag/')}>标签</a>
           <a href="/timeline/" aria-current={current('/timeline/') ?? current('/timeLine/')}>时间线</a>
+          <a href={rssPagePath} aria-current={current(rssPagePath)}>RSS</a>
           <a href="/contact/" aria-current={current('/contact/')}>联系</a>
         </div>
         <Search />
