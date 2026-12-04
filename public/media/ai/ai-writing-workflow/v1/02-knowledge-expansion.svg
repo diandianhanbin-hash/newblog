@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="515" viewBox="0 0 800 515" role="img" aria-label="从完善已有认知，到突破认知框架">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#94a3b8"/></marker><marker id="purple-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8055c4"/></marker></defs>
+<rect x="1" y="1" width="798" height="513" rx="20" fill="#fff" stroke="#e2e8f0"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="400" y="43" font-size="25" fill="#243447" font-weight="600" text-anchor="middle">从完善已有认知，到突破认知框架</text>
+<rect x="260" y="66" width="280" height="50" rx="11" fill="#64748b" fill-opacity="0.07" stroke="#64748b" stroke-opacity=".65"/>
+<text x="400.0" y="97.0" font-size="20" fill="#64748b" font-weight="600" text-anchor="middle">同一个讨论话题</text>
+<path d="M400 116 V137 H210 V158" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M400 137 H590 V158" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="45" y="161" width="330" height="240" rx="11" fill="#64748b" fill-opacity="0.045" stroke="#64748b" stroke-opacity=".65"/>
+<text x="210" y="191" font-size="22" fill="#64748b" font-weight="600" text-anchor="middle">Chat 自然对话</text>
+<rect x="425" y="161" width="330" height="240" rx="11" fill="#0d9488" fill-opacity="0.045" stroke="#0d9488" stroke-opacity=".65"/>
+<text x="590" y="191" font-size="22" fill="#0d9488" font-weight="600" text-anchor="middle">Deep Research</text>
+<rect x="63" y="208" width="294" height="145" rx="11" fill="#64748b" fill-opacity="0.025" stroke="#64748b" stroke-opacity=".65" stroke-dasharray="6 5"/>
+<text x="210" y="230" font-size="16" fill="#64748b" font-weight="400" text-anchor="middle">已有认知框架</text>
+<rect x="82" y="240" width="256" height="29" rx="11" fill="#64748b" fill-opacity="0.1"/>
+<text x="210" y="260" font-size="17" fill="#243447" font-weight="400" text-anchor="middle">A：补充细节</text>
+<rect x="82" y="275" width="256" height="29" rx="11" fill="#64748b" fill-opacity="0.1"/>
+<text x="210" y="295" font-size="17" fill="#243447" font-weight="400" text-anchor="middle">B：质疑逻辑</text>
+<rect x="82" y="310" width="256" height="29" rx="11" fill="#64748b" fill-opacity="0.1"/>
+<text x="210" y="330" font-size="17" fill="#243447" font-weight="400" text-anchor="middle">C：完善论证</text>
+<rect x="445" y="211" width="290" height="29" rx="11" fill="#0d9488" fill-opacity="0.1"/>
+<text x="590" y="231" font-size="17" fill="#243447" font-weight="400" text-anchor="middle">研究论文</text>
+<rect x="445" y="246" width="290" height="29" rx="11" fill="#0d9488" fill-opacity="0.1"/>
+<text x="590" y="266" font-size="17" fill="#243447" font-weight="400" text-anchor="middle">企业财报</text>
+<rect x="445" y="281" width="290" height="29" rx="11" fill="#0d9488" fill-opacity="0.1"/>
+<text x="590" y="301" font-size="17" fill="#243447" font-weight="400" text-anchor="middle">成熟实践</text>
+<rect x="445" y="316" width="290" height="29" rx="11" fill="#0d9488" fill-opacity="0.1"/>
+<text x="590" y="336" font-size="17" fill="#243447" font-weight="400" text-anchor="middle">反面案例</text>
+<text x="210" y="384" font-size="16" fill="#64748b" font-weight="400" text-anchor="middle">整理并保留暂定判断</text>
+<text x="590" y="384" font-size="16" fill="#0d9488" font-weight="400" text-anchor="middle">引入相对独立的外部参照</text>
+<path d="M210 401 V420 H400 V435" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M590 401 V420 H400" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<rect x="105" y="438" width="590" height="63" rx="11" fill="#c47a1b" fill-opacity="0.07" stroke="#c47a1b" stroke-opacity=".65"/>
+<text x="400.0" y="463" font-size="20" fill="#c47a1b" font-weight="600" text-anchor="middle">两套认知发生碰撞</text>
+<text x="400.0" y="487" font-size="16" fill="#243447" font-weight="400" text-anchor="middle">发现遗漏 · 验证判断 · 修正观点</text>
+</g></svg>

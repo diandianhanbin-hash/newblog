@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="835" viewBox="0 0 800 835" role="img" aria-label="我的 AI 写作工作流">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#94a3b8"/></marker><marker id="purple-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8055c4"/></marker></defs>
+<rect x="1" y="1" width="798" height="833" rx="20" fill="#fff" stroke="#e2e8f0"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="400" y="43" font-size="25" fill="#243447" font-weight="600" text-anchor="middle">我的 AI 写作工作流</text>
+<rect x="180" y="65" width="440" height="65" rx="11" fill="#64748b" fill-opacity="0.07" stroke="#64748b" stroke-opacity=".65"/>
+<text x="400.0" y="90" font-size="20" fill="#64748b" font-weight="600" text-anchor="middle">我：提出自己的想法</text>
+<text x="400.0" y="114" font-size="16" fill="#243447" font-weight="400" text-anchor="middle">经验、观点、问题与目标</text>
+<path d="M400 130 V146" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="105" y="149" width="590" height="65" rx="11" fill="#0d9488" fill-opacity="0.07" stroke="#0d9488" stroke-opacity=".65"/>
+<text x="400.0" y="174" font-size="20" fill="#0d9488" font-weight="600" text-anchor="middle">Chat：自然对话与思路整理</text>
+<text x="400.0" y="198" font-size="16" fill="#243447" font-weight="400" text-anchor="middle">整理已有认知，保留暂定判断</text>
+<path d="M400 214 V230" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="105" y="233" width="590" height="65" rx="11" fill="#0d9488" fill-opacity="0.07" stroke="#0d9488" stroke-opacity=".65"/>
+<text x="400.0" y="258" font-size="20" fill="#0d9488" font-weight="600" text-anchor="middle">Deep Research：引入外部知识</text>
+<text x="400.0" y="282" font-size="16" fill="#243447" font-weight="400" text-anchor="middle">论文、财报、成熟实践、反面证据</text>
+<path d="M400 298 V314" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="105" y="317" width="590" height="45" rx="11" fill="#0d9488" fill-opacity="0.07" stroke="#0d9488" stroke-opacity=".65"/>
+<text x="400.0" y="345.5" font-size="20" fill="#0d9488" font-weight="600" text-anchor="middle">原 Chat：整合认知，形成初稿</text>
+<rect x="28" y="380" width="744" height="352" rx="11" fill="#8055c4" fill-opacity="0.025" stroke="#8055c4" stroke-opacity=".65" stroke-dasharray="6 5"/>
+<path d="M400 362 V387" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="270" y="390" width="260" height="39" rx="11" fill="#8055c4" fill-opacity="0.07" stroke="#8055c4" stroke-opacity=".65"/>
+<text x="400.0" y="415.5" font-size="20" fill="#8055c4" font-weight="600" text-anchor="middle">Dot：调度与监督</text>
+<path d="M400 429 V445" fill="none" stroke="#8055c4" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#purple-arrow)"/>
+<rect x="65" y="448" width="635" height="42" rx="11" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-opacity=".65"/>
+<text x="382.5" y="475.0" font-size="20" fill="#2563eb" font-weight="600" text-anchor="middle">Codex：组织多模型独立评审</text>
+<path d="M400 490 V503 H141 V516" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<rect x="65" y="518" width="152" height="38" rx="11" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-opacity=".65"/>
+<text x="141.0" y="543.0" font-size="20" fill="#2563eb" font-weight="600" text-anchor="middle">GPT</text>
+<path d="M141 556 V569 H400" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M400 490 V503 H302 V516" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<rect x="226" y="518" width="152" height="38" rx="11" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-opacity=".65"/>
+<text x="302.0" y="543.0" font-size="20" fill="#2563eb" font-weight="600" text-anchor="middle">DeepSeek</text>
+<path d="M302 556 V569 H400" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M400 490 V503 H463 V516" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<rect x="387" y="518" width="152" height="38" rx="11" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-opacity=".65"/>
+<text x="463.0" y="543.0" font-size="20" fill="#2563eb" font-weight="600" text-anchor="middle">MiniMax</text>
+<path d="M463 556 V569 H400" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M400 490 V503 H624 V516" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<rect x="548" y="518" width="152" height="38" rx="11" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-opacity=".65"/>
+<text x="624.0" y="543.0" font-size="20" fill="#2563eb" font-weight="600" text-anchor="middle">Gemini</text>
+<path d="M624 556 V569 H400" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M400 569 V582" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="65" y="585" width="635" height="42" rx="11" fill="#8055c4" fill-opacity="0.07" stroke="#8055c4" stroke-opacity=".65"/>
+<text x="382.5" y="612.0" font-size="20" fill="#8055c4" font-weight="600" text-anchor="middle">Dot 回传评审意见，而不是重写稿</text>
+<path d="M400 627 V643" fill="none" stroke="#8055c4" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#purple-arrow)"/>
+<rect x="65" y="646" width="635" height="64" rx="11" fill="#0d9488" fill-opacity="0.07" stroke="#0d9488" stroke-opacity=".65"/>
+<text x="382.5" y="671" font-size="20" fill="#0d9488" font-weight="600" text-anchor="middle">原 Chat：吸收意见并修订</text>
+<text x="382.5" y="695" font-size="16" fill="#243447" font-weight="400" text-anchor="middle">可进一步附上实际改动说明</text>
+<path d="M700 678 H747 V410 H532" fill="none" stroke="#8055c4" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#purple-arrow)" stroke-dasharray="6 5"/>
+<text x="400" y="726" font-size="15" fill="#8055c4" font-weight="400" text-anchor="middle">按需复审，目前最多五轮</text>
+<path d="M400 732 V750" fill="none" stroke="#94a3b8" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="105" y="753" width="590" height="66" rx="11" fill="#c47a1b" fill-opacity="0.07" stroke="#c47a1b" stroke-opacity=".65"/>
+<text x="400.0" y="778" font-size="20" fill="#c47a1b" font-weight="600" text-anchor="middle">我：理解认知变化，审读最终成果</text>
+<text x="400.0" y="802" font-size="16" fill="#243447" font-weight="400" text-anchor="middle">关键争议与取舍仍由人决定</text>
+</g></svg>
