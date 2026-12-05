@@ -1,5 +1,5 @@
 ---
 import Home from '../components/Home.astro';
-import { getPosts } from '../lib/posts';
+import { getBlogPosts } from '../lib/posts';
 ---
-<Home posts={await getPosts()} page={1} />
+<Home posts={await getBlogPosts()} page={1} />

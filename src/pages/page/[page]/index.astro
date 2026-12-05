@@ -1,9 +1,9 @@
 ---
 import Home from '../../../components/Home.astro';
-import { getPosts, postsPerPage } from '../../../lib/posts';
+import { getBlogPosts, postsPerPage } from '../../../lib/posts';
 
 export async function getStaticPaths() {
-  const posts = await getPosts();
+  const posts = await getBlogPosts();
   const pageCount = Math.ceil(posts.length / postsPerPage);
   return Array.from({ length: Math.max(0, pageCount - 1) }, (_, index) => ({
     params: { page: String(index + 2) },

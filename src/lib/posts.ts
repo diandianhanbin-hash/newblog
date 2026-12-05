@@ -46,6 +46,10 @@ export async function getPosts() {
   );
 }
 
+export async function getBlogPosts() {
+  return (await getPosts()).filter((post) => !post.data.categories.includes('播客'));
+}
+
 export function groupPosts(posts: Post[], key: 'categories' | 'tags') {
   const groups = new Map<string, Post[]>();
   for (const post of posts) {

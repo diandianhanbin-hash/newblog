@@ -1,10 +1,10 @@
 import { readFile } from 'node:fs/promises';
 import { getRssString } from '@astrojs/rss';
-import { getPosts, postExcerpt, postUrl } from './posts';
+import { getBlogPosts, postExcerpt, postUrl } from './posts';
 import { rssFeeds } from './rss-config';
 
 export async function blogRss(site: URL) {
-  const posts = (await getPosts()).filter((post) => !post.data.categories.includes('播客'));
+  const posts = await getBlogPosts();
   const feed = rssFeeds.blog;
   return getRssString({
     title: feed.title,
